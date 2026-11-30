@@ -1,40 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="238" viewBox="0 0 940 238" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="278" viewBox="0 0 940 278" role="img" aria-labelledby="title desc">
   <title id="title">Ashish Kumar Mohanty</title>
-  <desc id="desc">Full-stack developer working on AI agents, SaaS and APIs. An abstract animated orbit sits beside the heading.</desc>
+  <desc id="desc">Full-stack developer building AI agents and SaaS. Animated paths connect a set of workflow nodes.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#0e1830"/><stop offset="1" stop-color="#16112c"/>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#0a1d23"/><stop offset="55%" stop-color="#0b1b26"/><stop offset="100%" stop-color="#192146"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#6b51de" stop-opacity=".36"/><stop offset="1" stop-color="#6b51de" stop-opacity="0"/>
+    <radialGradient id="bloom">
+      <stop stop-color="#7666ed" stop-opacity=".40"/><stop offset="1" stop-color="#7666ed" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#bbc8f9" opacity=".16"/>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".34" stop-color="white" stop-opacity=".7"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b9cde7" opacity=".23"/>
     </pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="938" height="236" rx="22"/></clipPath>
+    <mask id="grid-mask"><rect x="438" width="502" height="278" fill="url(#fade)"/></mask>
+    <clipPath id="round"><rect x="1" y="1" width="938" height="276" rx="22"/></clipPath>
+    <path id="top-route" pathLength="100" d="M 668,48 V 99 Q 668,114 685,114 H 733"/>
+    <path id="left-route" pathLength="100" d="M 612,143 H 724"/>
+    <path id="bottom-route" pathLength="100" d="M 678,232 V 188 Q 678,174 693,174 H 741"/>
+    <path id="right-route" pathLength="100" d="M 769,143 H 816 Q 835,143 835,128 V 89"/>
   </defs>
   <style>
-    .signal { stroke-dasharray: 60 850; animation: travel 6s linear infinite; }
-    .signal.secondary { stroke-dasharray: 30 880; animation-delay: -3s; }
-    .pulse { transform-origin: 745px 119px; animation: pulse 4s ease-in-out infinite; }
-    @keyframes travel { to { stroke-dashoffset: -910; } }
-    @keyframes pulse { 50% { transform: scale(1.2); opacity: .48; } }
-    @media (prefers-reduced-motion: reduce) { .signal, .pulse { animation: none; } }
+    .signal { stroke-dasharray: 14 86; animation: travel 4s linear infinite; }
+    .s2 { animation-delay: -2.8s; } .s3 { animation-delay: -1.8s; } .s4 { animation-delay: -.8s; }
+    .ring { transform-origin: 747px 143px; animation: pulse 3.2s ease-in-out infinite; }
+    @keyframes travel { to { stroke-dashoffset: -100; } }
+    @keyframes pulse { 55% { transform: scale(1.2); opacity: .42; } }
+    @media (prefers-reduced-motion: reduce) { .signal, .ring { animation: none; } }
   </style>
-  <rect x="1" y="1" width="938" height="236" rx="22" fill="url(#background)" stroke="#3d406b"/>
-  <g clip-path="url(#frame)">
-    <ellipse cx="745" cy="119" rx="250" ry="165" fill="url(#glow)"/>
-    <rect x="550" width="390" height="238" fill="url(#grid)"/>
-    <g fill="none">
-      <ellipse cx="745" cy="119" rx="134" ry="48" transform="rotate(-25 745 119)" stroke="#514c7c"/>
-      <ellipse cx="745" cy="119" rx="134" ry="48" transform="rotate(25 745 119)" stroke="#514c7c"/>
-      <ellipse class="signal" pathLength="910" cx="745" cy="119" rx="134" ry="48" transform="rotate(-25 745 119)" stroke="#6ef0d7" stroke-width="3" stroke-linecap="round"/>
-      <ellipse class="signal secondary" pathLength="910" cx="745" cy="119" rx="134" ry="48" transform="rotate(25 745 119)" stroke="#b7a5ff" stroke-width="3" stroke-linecap="round"/>
-      <circle class="pulse" cx="745" cy="119" r="27" stroke="#6ef0d7" stroke-opacity=".55"/>
-      <circle cx="745" cy="119" r="10" fill="#6ef0d7"/>
+  <rect x="1" y="1" width="938" height="276" rx="22" fill="url(#background)" stroke="#42616f"/>
+  <g clip-path="url(#round)">
+    <ellipse cx="781" cy="127" rx="250" ry="185" fill="url(#bloom)"/>
+    <rect x="438" width="502" height="278" fill="url(#dots)" mask="url(#grid-mask)"/>
+    <path d="M 52,62 H 85" stroke="#7ff0c8" stroke-width="2"/>
+    <text x="98" y="67" fill="#a5eecf" font-family="ui-monospace, monospace" font-size="15" font-weight="600" letter-spacing="1.5">FULL-STACK DEVELOPER</text>
+    <text x="49" y="132" fill="#f3f9fc" font-family="system-ui, sans-serif" font-size="49" font-weight="750">Ashish Kumar</text>
+    <text x="49" y="185" fill="#f3f9fc" font-family="system-ui, sans-serif" font-size="49" font-weight="750">Mohanty</text>
+    <text x="53" y="226" fill="#c2d9e4" font-family="system-ui, sans-serif" font-size="22">AI agents, SaaS products, and APIs</text>
+    <g fill="none" stroke="#627891" stroke-opacity=".57" stroke-width="1.5" stroke-linecap="round">
+      <use href="#left-route"/><use href="#top-route"/><use href="#bottom-route"/><use href="#right-route"/>
     </g>
+    <g fill="none" stroke-width="3" stroke-linecap="round">
+      <use class="signal" href="#top-route" stroke="#c5b4ff"/>
+      <use class="signal s2" href="#left-route" stroke="#7ff0c8"/>
+      <use class="signal s3" href="#bottom-route" stroke="#75d9ff"/>
+      <use class="signal s4" href="#right-route" stroke="#c5b4ff"/>
+    </g>
+    <circle class="ring" cx="747" cy="143" r="42" fill="none" stroke="#a1edda" stroke-opacity=".65"/>
+    <circle cx="747" cy="143" r="31" fill="#142e41" stroke="#8be8d1" stroke-width="2"/>
+    <path d="M 747,128 L 751,139 L 762,143 L 751,147 L 747,158 L 743,147 L 732,143 L 743,139 Z" fill="#c6fbe6"/>
+    <g fill="#16283e" stroke="#8299b5" stroke-width="1.5">
+      <rect x="656" y="37" width="24" height="24" rx="6"/>
+      <rect x="599" y="131" width="25" height="25" rx="6"/>
+      <rect x="666" y="220" width="24" height="24" rx="6"/>
+      <rect x="823" y="75" width="24" height="24" rx="6"/>
+    </g>
+    <g fill="#a5eecf"><circle cx="668" cy="49" r="3"/><circle cx="612" cy="143" r="3"/><circle cx="678" cy="232" r="3"/><circle cx="835" cy="87" r="3"/></g>
   </g>
-  <text x="54" y="65" fill="#8ff6df" font-family="ui-monospace, monospace" font-weight="600" font-size="15" letter-spacing="2">BENGALURU, INDIA</text>
-  <text x="52" y="126" fill="#f6f5ff" font-family="system-ui, sans-serif" font-weight="700" font-size="47">Ashish Kumar Mohanty</text>
-  <text x="54" y="169" fill="#c2c9eb" font-family="system-ui, sans-serif" font-size="21">Full-stack developer · AI agents, SaaS and APIs</text>
 </svg>
