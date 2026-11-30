@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="105" viewBox="0 0 940 105" role="img" aria-labelledby="title">
+  <title id="title">My work spans interfaces, backend services, AI workflows, and production deployments</title>
+  <style>
+    .flow { stroke-dasharray: 24 210; animation: flow 3.8s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -234; } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="938" height="103" rx="16" fill="#13172c" stroke="#3d406b"/>
+  <path d="M 119,33 H 821" fill="none" stroke="#4b4870" stroke-width="2"/>
+  <path class="flow" d="M 119,33 H 821" fill="none" stroke="#78f1d7" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#13172c" stroke="#90efd9" stroke-width="2">
+    <circle cx="119" cy="33" r="7"/><circle cx="353" cy="33" r="7"/>
+    <circle cx="587" cy="33" r="7"/><circle cx="821" cy="33" r="7"/>
+  </g>
+  <g fill="#e3e5fc" font-family="system-ui, sans-serif" font-size="19" font-weight="600" text-anchor="middle">
+    <text x="119" y="76">Interfaces</text><text x="353" y="76">Backend services</text>
+    <text x="587" y="76">AI workflows</text><text x="821" y="76">Deployment</text>
+  </g>
+</svg>
