@@ -1,21 +1,47 @@
-[![Ashish Kumar Mohanty, full-stack developer for AI agents, SaaS and APIs](./assets/profile-hero.svg)](https://ashish-kumar-mohanty.vercel.app)
+<p align="center">
+  <a href="https://ashish-kumar-mohanty.vercel.app"><img src="./assets/profile-hero.svg" width="940" alt="Ashish Kumar Mohanty, full-stack developer building AI agents and SaaS"></a>
+</p>
+<p align="center">
+  <strong><a href="https://ashish-kumar-mohanty.vercel.app">Explore my portfolio ↗</a></strong> ·
+  <a href="https://linkedin.com/in/ashish-kumar-mohanty">LinkedIn</a> ·
+  <a href="mailto:ashishkumarmohanty7797@gmail.com">Email me</a>
+</p>
 
-**[Portfolio ↗](https://ashish-kumar-mohanty.vercel.app)** · [LinkedIn](https://linkedin.com/in/ashish-kumar-mohanty) · [Email](mailto:ashishkumarmohanty7797@gmail.com)
+I’m a full-stack developer at **NxtGen Cloud Technologies** in Bengaluru. I build AI workflows and multi-tenant products, from the interface and API to deployment.
 
-I’m a full-stack developer at NxtGen Cloud Technologies in Bengaluru. I build multi-tenant SaaS, AI agents, and backend services, from the first interface to production deployment.
+## Featured projects
 
-## Selected work
+<table>
+  <tr>
+    <td width="36%"><a href="https://agent-creator-flow.vercel.app"><img src="https://ashish-kumar-mohanty.vercel.app/demos/agent-creator/poster.jpg" width="280" alt="Agent Creator product preview"></a></td>
+    <td>
+      <strong><a href="https://agent-creator-flow.vercel.app">Agent Creator</a></strong> · Applied AI<br>
+      Build and test AI agents on a visual canvas, then ship them as an API, chat widget, or MCP server.<br>
+      <a href="https://agent-creator-flow.vercel.app">Live demo ↗</a> · <a href="https://ashish-kumar-mohanty.vercel.app/demos/agent-creator/clip.mp4">Video</a> · <a href="https://ashish-kumar-mohanty.vercel.app/demos/agent-creator/guide.pdf">PDF guide</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="36%"><a href="https://hr-platform-mauve-zeta.vercel.app"><img src="https://ashish-kumar-mohanty.vercel.app/demos/peoplix/poster.jpg" width="280" alt="Peoplix HR product preview"></a></td>
+    <td>
+      <strong><a href="https://hr-platform-mauve-zeta.vercel.app">Peoplix HR</a></strong> · Multi-tenant SaaS<br>
+      Run leave, hiring, and payroll for multiple companies, with role-based access and configurable modules.<br>
+      <a href="https://hr-platform-mauve-zeta.vercel.app">Live demo ↗</a> · <a href="https://ashish-kumar-mohanty.vercel.app/demos/peoplix/clip.mp4">Video</a> · <a href="https://ashish-kumar-mohanty.vercel.app/demos/peoplix/guide.pdf">PDF guide</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="36%"><a href="https://campusly-lms.vercel.app"><img src="https://ashish-kumar-mohanty.vercel.app/demos/campusly/poster.jpg" width="280" alt="Campusly product preview"></a></td>
+    <td>
+      <strong><a href="https://campusly-lms.vercel.app">Campusly</a></strong> · Education SaaS<br>
+      Give school admins, teachers, students, and parents their own workspaces for classes, attendance, and assessments.<br>
+      <a href="https://campusly-lms.vercel.app">Live demo ↗</a> · <a href="https://ashish-kumar-mohanty.vercel.app/demos/campusly/clip.mp4">Video</a> · <a href="https://ashish-kumar-mohanty.vercel.app/demos/campusly/guide.pdf">PDF guide</a>
+    </td>
+  </tr>
+</table>
 
-| Project | What it does | Try it |
-| :--- | :--- | :--- |
-| **Agent Creator** | Visual builder for composing AI workflows, testing them in streamed chat, and deploying them as APIs, widgets, or MCP servers. | [Live app](https://agent-creator-flow.vercel.app) · [Video](https://ashish-kumar-mohanty.vercel.app/demos/agent-creator/clip.mp4) · [PDF guide](https://ashish-kumar-mohanty.vercel.app/demos/agent-creator/guide.pdf) |
-| **Peoplix HR** | Multi-tenant HR and payroll SaaS with role-based access, leave approvals, hiring, and per-company modules. | [Live app](https://hr-platform-mauve-zeta.vercel.app) · [Video](https://ashish-kumar-mohanty.vercel.app/demos/peoplix/clip.mp4) · [PDF guide](https://ashish-kumar-mohanty.vercel.app/demos/peoplix/guide.pdf) |
-| **Campusly** | Modular school management and LMS with dedicated workspaces for administrators, teachers, students, and parents. | [Live app](https://campusly-lms.vercel.app) · [Video](https://ashish-kumar-mohanty.vercel.app/demos/campusly/clip.mp4) · [PDF guide](https://ashish-kumar-mohanty.vercel.app/demos/campusly/guide.pdf) |
+## Tools I build with
 
-## What I build with
+**Interfaces** · React, Next.js, TypeScript, Tailwind CSS  
+**Backend** · Node.js, Python, Go, PostgreSQL, MongoDB, Redis  
+**Applied AI** · LangGraph, LangChain, retrieval-augmented generation, MCP
 
-- **Frontend** · React, Next.js, TypeScript, Tailwind CSS
-- **Backend** · Node.js, Python, Go, PostgreSQL, MongoDB, Redis
-- **AI** · LangChain, LangGraph, retrieval-augmented generation, and MCP
-
-![Interfaces, backend services, AI workflows, and deployment](./assets/profile-workflow.svg)
+**NVIDIA training** · [Agentic AI Applications](https://learn.nvidia.com/certificates?id=xw787WZVSnCIfRfQai_roA) · [RAG Agents](https://learn.nvidia.com/certificates?id=RyYVngIsTwCzfjvKL7cq8A)
