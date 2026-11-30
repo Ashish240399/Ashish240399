@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="238" viewBox="0 0 940 238" role="img" aria-labelledby="title desc">
+  <title id="title">Ashish Kumar Mohanty</title>
+  <desc id="desc">Full-stack developer working on AI agents, SaaS and APIs. An abstract animated orbit sits beside the heading.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0e1830"/><stop offset="1" stop-color="#16112c"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#6b51de" stop-opacity=".36"/><stop offset="1" stop-color="#6b51de" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#bbc8f9" opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="938" height="236" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .signal { stroke-dasharray: 60 850; animation: travel 6s linear infinite; }
+    .signal.secondary { stroke-dasharray: 30 880; animation-delay: -3s; }
+    .pulse { transform-origin: 745px 119px; animation: pulse 4s ease-in-out infinite; }
+    @keyframes travel { to { stroke-dashoffset: -910; } }
+    @keyframes pulse { 50% { transform: scale(1.2); opacity: .48; } }
+    @media (prefers-reduced-motion: reduce) { .signal, .pulse { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="938" height="236" rx="22" fill="url(#background)" stroke="#3d406b"/>
+  <g clip-path="url(#frame)">
+    <ellipse cx="745" cy="119" rx="250" ry="165" fill="url(#glow)"/>
+    <rect x="550" width="390" height="238" fill="url(#grid)"/>
+    <g fill="none">
+      <ellipse cx="745" cy="119" rx="134" ry="48" transform="rotate(-25 745 119)" stroke="#514c7c"/>
+      <ellipse cx="745" cy="119" rx="134" ry="48" transform="rotate(25 745 119)" stroke="#514c7c"/>
+      <ellipse class="signal" pathLength="910" cx="745" cy="119" rx="134" ry="48" transform="rotate(-25 745 119)" stroke="#6ef0d7" stroke-width="3" stroke-linecap="round"/>
+      <ellipse class="signal secondary" pathLength="910" cx="745" cy="119" rx="134" ry="48" transform="rotate(25 745 119)" stroke="#b7a5ff" stroke-width="3" stroke-linecap="round"/>
+      <circle class="pulse" cx="745" cy="119" r="27" stroke="#6ef0d7" stroke-opacity=".55"/>
+      <circle cx="745" cy="119" r="10" fill="#6ef0d7"/>
+    </g>
+  </g>
+  <text x="54" y="65" fill="#8ff6df" font-family="ui-monospace, monospace" font-weight="600" font-size="15" letter-spacing="2">BENGALURU, INDIA</text>
+  <text x="52" y="126" fill="#f6f5ff" font-family="system-ui, sans-serif" font-weight="700" font-size="47">Ashish Kumar Mohanty</text>
+  <text x="54" y="169" fill="#c2c9eb" font-family="system-ui, sans-serif" font-size="21">Full-stack developer · AI agents, SaaS and APIs</text>
+</svg>
